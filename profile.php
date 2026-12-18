@@ -32,16 +32,16 @@ if (!defined('CHECKS_CAM_ROUTER')) {
 	<!-- This site is optimized with the Yoast SEO plugin v29.1 - https://yoast.com/product/yoast-seo-wordpress/ -->
 	<title>[ NHẬT ANH DEV ] Admin uy tín tại Checkscam</title>
 	<meta name="description" content="Hồ sơ cung cấp thông tin liên hệ và dữ liệu xác thực của NHẬT ANH DEV để người dùng kiểm tra. Khuyến nghị giao dịch dưới 30.000.000.vnđ để hạn chế rủi ro.">
-	<link rel="canonical" href="https://admin.checkscam.vn/profile/nhatanh-dev/">
+	<link rel="canonical" href="https://admin-checkscam.site.je/profile/nhatanh-dev/">
 	<meta property="og:locale" content="vi_VN">
 	<meta property="og:type" content="article">
 	<meta property="og:title" content="[ NHẬT ANH DEV ] Admin uy tín tại Checkscam">
 	<meta property="og:description" content="Hồ sơ cung cấp thông tin liên hệ và dữ liệu xác thực của NHẬT ANH DEV để người dùng kiểm tra. Khuyến nghị giao dịch dưới 30.000.000.vnđ để hạn chế rủi ro.">
-	<meta property="og:url" content="https://admin.checkscam.vn/profile/nhatanh-dev/">
+	<meta property="og:url" content="https://admin-checkscam.site.je/profile/nhatanh-dev/">
 	<meta property="og:site_name" content="✧ ADMIN CS ✧★★★★★">
 	<meta property="article:modified_time" content="2026-11-17T06:36:20+00:00">
-	<meta property="og:image" content="https://anuragaming.github.io/checkscam-admin-dong/images/og-preview.jpg">
-	<meta property="og:image:secure_url" content="https://anuragaming.github.io/checkscam-admin-dong/images/og-preview.jpg">
+	<meta property="og:image" content="https://admin-checkscam.site.je/images/og-preview.jpg">
+	<meta property="og:image:secure_url" content="https://admin-checkscam.site.je/images/og-preview.jpg">
 	<meta property="og:image:alt" content="[ NHẬT ANH DEV ] Admin uy tín tại Checkscam">
 	<meta property="og:image:width" content="1017">
 	<meta property="og:image:height" content="565">
@@ -49,10 +49,10 @@ if (!defined('CHECKS_CAM_ROUTER')) {
 	<meta name="twitter:card" content="summary_large_image">
 	<meta name="twitter:title" content="[ NHẬT ANH DEV ] Admin uy tín tại Checkscam">
 	<meta name="twitter:description" content="Hồ sơ cung cấp thông tin liên hệ và dữ liệu xác thực của NHẬT ANH DEV để người dùng kiểm tra.">
-	<meta name="twitter:image" content="https://anuragaming.github.io/checkscam-admin-dong/images/og-preview.jpg">
+	<meta name="twitter:image" content="https://admin-checkscam.site.je/images/og-preview.jpg">
 	<meta name="twitter:label1" content="Ước tính thời gian đọc">
 	<meta name="twitter:data1" content="1 phút">
-	<script type="application/ld+json" class="yoast-schema-graph">{"@context":"https://schema.org","@type":"ProfilePage","url":"https://anuragaming.github.io/checkscam-admin-dong/","name":"[ NHẬT ANH DEV ] Admin uy tín tại Checkscam","description":"Hồ sơ cung cấp thông tin liên hệ và dữ liệu xác thực của NHẬT ANH DEV để người dùng kiểm tra. Khuyến nghị giao dịch dưới 30.000.000.vnđ để hạn chế rủi ro.","inLanguage":"vi","primaryImageOfPage":{"@type":"ImageObject","url":"https://anuragaming.github.io/checkscam-admin-dong/images/og-preview.jpg","width":1017,"height":565},"mainEntity":{"@type":"Person","name":"Nhật Anh Dev","image":"https://anuragaming.github.io/checkscam-admin-dong/images/avatar.jpg","url":"https://anuragaming.github.io/checkscam-admin-dong/"}}</script>
+	<script type="application/ld+json" class="yoast-schema-graph">{"@context":"https://schema.org","@type":"ProfilePage","url":"https://admin-checkscam.site.je/profile/nhatanh-dev/","name":"[ NHẬT ANH DEV ] Admin uy tín tại Checkscam","description":"Hồ sơ cung cấp thông tin liên hệ và dữ liệu xác thực của NHẬT ANH DEV để người dùng kiểm tra. Khuyến nghị giao dịch dưới 30.000.000.vnđ để hạn chế rủi ro.","inLanguage":"vi","primaryImageOfPage":{"@type":"ImageObject","url":"https://admin-checkscam.site.je/images/og-preview.jpg","width":1017,"height":565},"mainEntity":{"@type":"Person","name":"Nhật Anh Dev","image":"https://admin-checkscam.site.je/images/avatar.jpg","url":"https://admin-checkscam.site.je/profile/nhatanh-dev/"}}</script>
 	<!-- / Yoast SEO plugin. -->
 
 
@@ -213,7 +213,8 @@ display: none !important;}
 bottom: 60px !important;
 }
 }
-</style></head>
+</style><link rel="shortcut icon" href="<?= $base ?>/favicon.ico" sizes="any">
+</head>
 
 <body class="wp-singular profile-template-default single single-profile postid-387457 wp-theme-hungdevwp">
 <div class="site">
