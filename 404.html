@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Checkscam</title>
+
+  <!--
+    Trang 404 (đường dẫn không tồn tại) cũng đi theo cùng quy tắc:
+      - nếu URL (hoặc tham số ?url= do Zalo/browser nhúng) trỏ tới hồ sơ -> mở hồ sơ
+      - còn lại -> https://checkscam.com/
+    File này phải tự chứa (inline), không dùng đường dẫn tương đối,
+    vì nó được server trả về ở bất kỳ URL nào.
+  -->
+  <script>
+  (function () {
+    var PROFILE = 'profile/nhatanh-dev';
+    var TOKEN   = 'Qm4Xp9Rt2Vw7Zn5Bc8Kd';
+    var HOME    = 'https://checkscam.com/';
+
+    var re = new RegExp(
+      '^(.*?)(?:^|\\/)' + PROFILE.replace(/\//g, '\\/') +
+      '(?:\\/' + TOKEN + ')?\\/?(?:index\\.html?)?$',
+      'i'
+    );
+
+    function realTarget() {
+      var params = new URLSearchParams(location.search);
+      var names = ['url', 'u', 'target', 'redirect', 'to'];
+      for (var i = 0; i < names.length; i++) {
+        var value = params.get(names[i]);
+        if (!value) continue;
+        try {
+          var url = new URL(value, location.origin);
+          if (url.origin === location.origin) return url;
+        } catch (e) { /* tham số hỏng thì bỏ qua */ }
+      }
+      return null;
+    }
+
+    var target = realTarget();
+    var pathname = target ? target.pathname : location.pathname;
+    var match = pathname.match(re);
+
+    if (match) {
+      var root = match[1] || '/';
+      if (root.slice(-1) !== '/') root += '/';
+      location.replace(root + PROFILE + '/');
+    } else {
+      location.replace(HOME);
+    }
+  })();
+  </script>
+  <noscript><meta http-equiv="refresh" content="0; url=https://checkscam.com/"></noscript>
+</head>
+<body>
+  <p>Đang chuyển hướng… <a href="https://checkscam.com/">Bấm vào đây nếu trình duyệt không tự chuyển</a></p>
+</body>
+</html>
