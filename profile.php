@@ -1,3 +1,10 @@
+<?php
+// Trang hồ sơ - chỉ được nạp từ index.php (router), chặn truy cập trực tiếp
+if (!defined('CHECKS_CAM_ROUTER')) {
+    http_response_code(404);
+    exit;
+}
+?>
 <html lang="vi"><head><script type="text/javascript" async="" src="https://www.googletagmanager.com/gtag/js?id=GT-MQDT3D3D&amp;cx=c&amp;gtm=4e6cg0h2"></script><script type="text/javascript" async="" src="https://www.googletagmanager.com/gtag/js?id=G-8WTQQ9LFJB&amp;cx=c&amp;gtm=4e6cg0h2"></script><script type="text/javascript">window.location.href.indexOf("/www.")>0&&(window.location.href=window.location.href.replace("/www.","/"));</script>
 
 
@@ -11,14 +18,14 @@
 	<link rel="stylesheet" id="h-style-css" href="https://admin.checkscam.vn/wp-content/themes/hungdevwp/style.css?ver=8.6" type="text/css" media="all">
 	<style id="local-fonts">
 		/* Font local để không bị Cloudflare chặn khi tải font từ domain gốc */
-		@font-face { font-family: 'gs'; font-style: normal; font-weight: 400; font-display: swap; src: url('../../fonts/GoogleSans-Regular.ttf') format('truetype'); }
-		@font-face { font-family: 'gs'; font-style: italic; font-weight: 400; font-display: swap; src: url('../../fonts/GoogleSans-Italic.ttf') format('truetype'); }
-		@font-face { font-family: 'gs'; font-style: normal; font-weight: 700; font-display: swap; src: url('../../fonts/GoogleSans-Bold.ttf') format('truetype'); }
-		@font-face { font-family: 'gs'; font-style: italic; font-weight: 700; font-display: swap; src: url('../../fonts/GoogleSans-BoldItalic.ttf') format('truetype'); }
-		@font-face { font-family: 'rb'; font-style: normal; font-weight: 400; font-display: swap; src: url('../../fonts/Roboto-Regular.ttf') format('truetype'); }
-		@font-face { font-family: 'rb'; font-style: italic; font-weight: 400; font-display: swap; src: url('../../fonts/Roboto-Italic.ttf') format('truetype'); }
-		@font-face { font-family: 'rb'; font-style: normal; font-weight: 700; font-display: swap; src: url('../../fonts/Roboto-Bold.ttf') format('truetype'); }
-		@font-face { font-family: 'rb'; font-style: italic; font-weight: 700; font-display: swap; src: url('../../fonts/Roboto-BoldItalic.ttf') format('truetype'); }
+		@font-face { font-family: 'gs'; font-style: normal; font-weight: 400; font-display: swap; src: url('<?= $base ?>/fonts/GoogleSans-Regular.ttf') format('truetype'); }
+		@font-face { font-family: 'gs'; font-style: italic; font-weight: 400; font-display: swap; src: url('<?= $base ?>/fonts/GoogleSans-Italic.ttf') format('truetype'); }
+		@font-face { font-family: 'gs'; font-style: normal; font-weight: 700; font-display: swap; src: url('<?= $base ?>/fonts/GoogleSans-Bold.ttf') format('truetype'); }
+		@font-face { font-family: 'gs'; font-style: italic; font-weight: 700; font-display: swap; src: url('<?= $base ?>/fonts/GoogleSans-BoldItalic.ttf') format('truetype'); }
+		@font-face { font-family: 'rb'; font-style: normal; font-weight: 400; font-display: swap; src: url('<?= $base ?>/fonts/Roboto-Regular.ttf') format('truetype'); }
+		@font-face { font-family: 'rb'; font-style: italic; font-weight: 400; font-display: swap; src: url('<?= $base ?>/fonts/Roboto-Italic.ttf') format('truetype'); }
+		@font-face { font-family: 'rb'; font-style: normal; font-weight: 700; font-display: swap; src: url('<?= $base ?>/fonts/Roboto-Bold.ttf') format('truetype'); }
+		@font-face { font-family: 'rb'; font-style: italic; font-weight: 700; font-display: swap; src: url('<?= $base ?>/fonts/Roboto-BoldItalic.ttf') format('truetype'); }
 	</style>
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
 
@@ -416,7 +423,7 @@ display: none !important;
                             <li>Khuyến nghị giao dịch: <span>dưới 30 triệu </span></li>
             </ul>
                             <a href="https://admin.checkscam.vn/">
-                                                        <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="500" zoomAndPan="magnify" viewBox="0 0 375 374.999991" height="500" preserveAspectRatio="xMidYMid meet" version="1.0"><defs><filter x="0%" y="0%" width="100%" height="100%" id="484e32e0b6"><feColorMatrix values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 1 0" color-interpolation-filters="sRGB"></feColorMatrix></filter><filter x="0%" y="0%" width="100%" height="100%" id="aaccc9bf0f"><feColorMatrix values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0.2126 0.7152 0.0722 0 0" color-interpolation-filters="sRGB"></feColorMatrix></filter><mask id="b71ab82602"><g filter="url(#484e32e0b6)"><g filter="url(#aaccc9bf0f)" transform="matrix(1.231445, 0, 0, 1.230469, -1269.779096, -124.604296)"><image x="0" y="0" width="1536" xlink:href="../../images/badge-mask.png" height="1024" preserveAspectRatio="xMidYMid meet"></image></g></g></mask></defs><g mask="url(#b71ab82602)"><g transform="matrix(1.231445, 0, 0, 1.230469, -1269.779096, -124.604296)"><image x="0" y="0" width="1536" xlink:href="../../images/badge-color.png" height="1024" preserveAspectRatio="xMidYMid meet"></image></g></g></svg>
+                                                        <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="500" zoomAndPan="magnify" viewBox="0 0 375 374.999991" height="500" preserveAspectRatio="xMidYMid meet" version="1.0"><defs><filter x="0%" y="0%" width="100%" height="100%" id="484e32e0b6"><feColorMatrix values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 1 0" color-interpolation-filters="sRGB"></feColorMatrix></filter><filter x="0%" y="0%" width="100%" height="100%" id="aaccc9bf0f"><feColorMatrix values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0.2126 0.7152 0.0722 0 0" color-interpolation-filters="sRGB"></feColorMatrix></filter><mask id="b71ab82602"><g filter="url(#484e32e0b6)"><g filter="url(#aaccc9bf0f)" transform="matrix(1.231445, 0, 0, 1.230469, -1269.779096, -124.604296)"><image x="0" y="0" width="1536" xlink:href="<?= $base ?>/images/badge-mask.png" height="1024" preserveAspectRatio="xMidYMid meet"></image></g></g></mask></defs><g mask="url(#b71ab82602)"><g transform="matrix(1.231445, 0, 0, 1.230469, -1269.779096, -124.604296)"><image x="0" y="0" width="1536" xlink:href="<?= $base ?>/images/badge-color.png" height="1024" preserveAspectRatio="xMidYMid meet"></image></g></g></svg>
                                                  </a>
                     </div>
 
@@ -466,7 +473,7 @@ display: none !important;
 </div>
 </div>
 
-                    <img class="utttin" src="../../images/profile-xacminh.svg" alt="xác minh uy tín">
+                    <img class="utttin" src="<?= $base ?>/images/profile-xacminh.svg" alt="xác minh uy tín">
 
                 </div>
        
